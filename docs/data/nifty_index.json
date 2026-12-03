@@ -1,53 +1,53 @@
 {
-  "updated_at": "21-Nov-2026 12:46 AM IST",
+  "updated_at": "03-Dec-2026 07:14 PM IST",
   "indices": [
     {
       "label": "NIFTY 50",
       "ticker": "^NSEI",
-      "close": 25514.3,
-      "prev_close": 25227.95,
-      "open": 25186.8,
-      "high": 25514.3,
-      "low": 25104.8,
-      "change": 286.35,
-      "change_pct": 1.14,
-      "date": "19-Nov-2026"
+      "close": 25648.5,
+      "prev_close": 25670.0,
+      "open": 25779.85,
+      "high": 25820.0,
+      "low": 25480.75,
+      "change": -21.5,
+      "change_pct": -0.08,
+      "date": "03-Dec-2026"
     },
     {
       "label": "BANKNIFTY",
       "ticker": "^NSEBANK",
-      "close": 63063.0,
-      "prev_close": 62038.65,
-      "open": 62081.3,
-      "high": 63063.0,
-      "low": 61951.1,
-      "change": 1024.35,
-      "change_pct": 1.65,
-      "date": "19-Nov-2026"
+      "close": 63275.7,
+      "prev_close": 63785.55,
+      "open": 64027.6,
+      "high": 64086.95,
+      "low": 62923.95,
+      "change": -509.85,
+      "change_pct": -0.8,
+      "date": "03-Dec-2026"
     },
     {
       "label": "SENSEX",
       "ticker": "^BSESN",
-      "close": 83021.75,
-      "prev_close": 82031.81,
-      "open": 82074.16,
-      "high": 83043.87,
-      "low": 81698.63,
-      "change": 989.94,
-      "change_pct": 1.21,
-      "date": "19-Nov-2026"
+      "close": 83367.37,
+      "prev_close": 83630.69,
+      "open": 84133.8,
+      "high": 84176.95,
+      "low": 83001.21,
+      "change": -263.32,
+      "change_pct": -0.31,
+      "date": "03-Dec-2026"
     },
     {
       "label": "NIFTY IT",
       "ticker": "^CNXIT",
-      "close": 30919.45,
-      "prev_close": 31262.3,
-      "open": 31043.75,
-      "high": 31106.9,
-      "low": 30500.75,
-      "change": -342.85,
-      "change_pct": -1.1,
-      "date": "19-Nov-2026"
+      "close": 32296.95,
+      "prev_close": 32547.25,
+      "open": 32773.25,
+      "high": 32933.2,
+      "low": 32179.75,
+      "change": -250.3,
+      "change_pct": -0.77,
+      "date": "03-Dec-2026"
     }
   ]
 }
