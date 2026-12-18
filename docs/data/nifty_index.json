@@ -1,53 +1,53 @@
 {
-  "updated_at": "03-Dec-2026 07:14 PM IST",
+  "updated_at": "18-Dec-2026 10:25 PM IST",
   "indices": [
     {
       "label": "NIFTY 50",
       "ticker": "^NSEI",
-      "close": 25648.5,
-      "prev_close": 25670.0,
-      "open": 25779.85,
-      "high": 25820.0,
-      "low": 25480.75,
-      "change": -21.5,
-      "change_pct": -0.08,
-      "date": "03-Dec-2026"
+      "close": 25728.55,
+      "prev_close": 25660.25,
+      "open": 25709.6,
+      "high": 25819.6,
+      "low": 25543.3,
+      "change": 68.3,
+      "change_pct": 0.27,
+      "date": "18-Dec-2026"
     },
     {
       "label": "BANKNIFTY",
       "ticker": "^NSEBANK",
-      "close": 63275.7,
-      "prev_close": 63785.55,
-      "open": 64027.6,
-      "high": 64086.95,
-      "low": 62923.95,
-      "change": -509.85,
-      "change_pct": -0.8,
-      "date": "03-Dec-2026"
+      "close": 63909.6,
+      "prev_close": 63579.75,
+      "open": 63697.2,
+      "high": 64037.0,
+      "low": 63229.0,
+      "change": 329.85,
+      "change_pct": 0.52,
+      "date": "18-Dec-2026"
     },
     {
       "label": "SENSEX",
       "ticker": "^BSESN",
-      "close": 83367.37,
-      "prev_close": 83630.69,
-      "open": 84133.8,
-      "high": 84176.95,
-      "low": 83001.21,
-      "change": -263.32,
-      "change_pct": -0.31,
-      "date": "03-Dec-2026"
+      "close": 83912.12,
+      "prev_close": 83586.55,
+      "open": 83694.27,
+      "high": 83987.3,
+      "low": 83170.22,
+      "change": 325.57,
+      "change_pct": 0.39,
+      "date": "18-Dec-2026"
     },
     {
       "label": "NIFTY IT",
       "ticker": "^CNXIT",
-      "close": 32296.95,
-      "prev_close": 32547.25,
-      "open": 32773.25,
-      "high": 32933.2,
-      "low": 32179.75,
-      "change": -250.3,
-      "change_pct": -0.77,
-      "date": "03-Dec-2026"
+      "close": 32692.7,
+      "prev_close": 32258.3,
+      "open": 32444.65,
+      "high": 32692.7,
+      "low": 32033.05,
+      "change": 434.4,
+      "change_pct": 1.35,
+      "date": "18-Dec-2026"
     }
   ]
 }
